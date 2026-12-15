@@ -1,0 +1,173 @@
+[
+  {
+    "id": "apple",
+    "name": "Apple",
+    "category": "Технологи",
+    "hint": "iPhone утсыг үйлдвэрлэдэг компани.",
+    "color": "000000",
+    "image": "assets/logos/apple.svg",
+    "ok": true
+  },
+  {
+    "id": "google",
+    "name": "Google",
+    "category": "Технологи",
+    "hint": "Дэлхийн томоохон хайлтын систем.",
+    "color": "4285F4",
+    "image": "assets/logos/google.svg",
+    "ok": true
+  },
+  {
+    "id": "youtube",
+    "name": "YouTube",
+    "category": "Технологи",
+    "hint": "Видео үзэж, нийтэлдэг платформ.",
+    "color": "FF0000",
+    "image": "assets/logos/youtube.svg",
+    "ok": true
+  },
+  {
+    "id": "spotify",
+    "name": "Spotify",
+    "category": "Технологи",
+    "hint": "Дуу, подкаст сонсох үйлчилгээ.",
+    "color": "1DB954",
+    "image": "assets/logos/spotify.svg",
+    "ok": true
+  },
+  {
+    "id": "nike",
+    "name": "Nike",
+    "category": "Спорт",
+    "hint": "Just Do It уриатай спортын брэнд.",
+    "color": "111111",
+    "image": "assets/logos/nike.svg",
+    "ok": true
+  },
+  {
+    "id": "adidas",
+    "name": "Adidas",
+    "category": "Спорт",
+    "hint": "Гурван судлаараа танигддаг спортын брэнд.",
+    "color": "111111",
+    "image": "assets/logos/adidas.svg",
+    "ok": true
+  },
+  {
+    "id": "puma",
+    "name": "Puma",
+    "category": "Спорт",
+    "hint": "Үсэрч буй том муурын дүрстэй брэнд.",
+    "color": "111111",
+    "image": "assets/logos/puma.svg",
+    "ok": true
+  },
+  {
+    "id": "tesla",
+    "name": "Tesla",
+    "category": "Автомашин",
+    "hint": "Цахилгаан автомашин үйлдвэрлэдэг компани.",
+    "color": "E82127",
+    "image": "assets/logos/tesla.svg",
+    "ok": true
+  },
+  {
+    "id": "bmw",
+    "name": "BMW",
+    "category": "Автомашин",
+    "hint": "Германы автомашины гурван үсэгтэй брэнд.",
+    "color": "0066B1",
+    "image": "assets/logos/bmw.svg",
+    "ok": true
+  },
+  {
+    "id": "toyota",
+    "name": "Toyota",
+    "category": "Автомашин",
+    "hint": "Prius загварыг үйлдвэрлэдэг Японы компани.",
+    "color": "EB0A1E",
+    "image": "assets/logos/toyota.svg",
+    "ok": true
+  },
+  {
+    "id": "mcdonalds",
+    "name": "McDonald's",
+    "category": "Хоол, ундаа",
+    "hint": "Алтан нуман M тэмдэгтэй түргэн хоолны сүлжээ.",
+    "color": "FFC72C",
+    "image": "assets/logos/mcdonalds.svg",
+    "ok": true
+  },
+  {
+    "id": "starbucks",
+    "name": "Starbucks",
+    "category": "Хоол, ундаа",
+    "hint": "Ногоон лусын дагины дүрстэй кофены сүлжээ.",
+    "color": "00754A",
+    "image": "assets/logos/starbucks.svg",
+    "ok": true
+  },
+  {
+    "id": "cocacola",
+    "name": "Coca-Cola",
+    "category": "Хоол, ундаа",
+    "hint": "Улаан шошготой алдартай хийжүүлсэн ундаа.",
+    "color": "D00000",
+    "image": "assets/logos/cocacola.svg",
+    "ok": true
+  },
+  {
+    "id": "kfc",
+    "name": "KFC",
+    "category": "Хоол, ундаа",
+    "hint": "Хурандаа Сандерсын дүрстэй тахианы сүлжээ.",
+    "color": "F40027",
+    "image": "assets/logos/kfc.svg",
+    "ok": true
+  },
+  {
+    "id": "samsung",
+    "name": "Samsung",
+    "category": "Технологи",
+    "hint": "Galaxy цувралын утас үйлдвэрлэдэг.",
+    "color": "1428A0",
+    "image": "assets/logos/samsung.svg",
+    "ok": true
+  },
+  {
+    "id": "netflix",
+    "name": "Netflix",
+    "category": "Технологи",
+    "hint": "Цуврал, кино үзэх стриминг үйлчилгээ.",
+    "color": "E50914",
+    "image": "assets/logos/netflix.svg",
+    "ok": true
+  },
+  {
+    "id": "tiktok",
+    "name": "TikTok",
+    "category": "Технологи",
+    "hint": "Богино бичлэгийн алдартай платформ.",
+    "color": "111111",
+    "image": "assets/logos/tiktok.svg",
+    "ok": true
+  },
+  {
+    "id": "instagram",
+    "name": "Instagram",
+    "category": "Технологи",
+    "hint": "Зураг, Reel нийтэлдэг платформ.",
+    "color": "E4405F",
+    "image": "assets/logos/instagram.svg",
+    "ok": true
+  },
+  {
+    "id": "ikea",
+    "name": "IKEA",
+    "category": "Худалдаа",
+    "hint": "Шведээс гаралтай угсардаг тавилгын дэлгүүр.",
+    "color": "0058A3",
+    "image": "assets/logos/ikea.svg",
+    "ok": true
+  }
+]
