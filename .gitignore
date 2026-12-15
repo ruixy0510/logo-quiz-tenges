@@ -50,3 +50,6 @@ app.*.map.json
 .netlify/
 
 /docs/reference/
+
+/deliverables/
+/docs/reference-render/
