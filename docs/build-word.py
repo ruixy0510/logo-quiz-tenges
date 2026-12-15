@@ -6,8 +6,21 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.enum.style import WD_STYLE_TYPE
+from docx.opc.constants import RELATIONSHIP_TYPE as RT
 
 ROOT=Path(__file__).resolve().parent.parent
+APP_URL='https://logo-quiz-mn.netlify.app'
+
+def app_link(paragraph, size=11):
+    link=OxmlElement('w:hyperlink')
+    link.set(qn('r:id'),paragraph.part.relate_to(APP_URL,RT.HYPERLINK,is_external=True))
+    run=paragraph.add_run(APP_URL)
+    run.font.name='Arial'
+    run.font.size=Pt(size)
+    run.font.color.rgb=RGBColor.from_string('163D78')
+    run.underline=True
+    link.append(run._r)
+    paragraph._p.append(link)
 doc=Document('C:/Users/asus/Downloads/Ugiin_Haan_widget_shaardlaga.docx')
 for style in doc.styles:
     if style.style_id in ['Heading1','Heading2']:
@@ -65,7 +78,7 @@ h('Зорилго, зорилт')
 p('Зорилго нь брэнд таних чадварыг зугаатай тоглолтоор шалгах, Flutter-ийн оролт, навигаци, төлөв болон локал хадгалалтыг хэрэгжүүлэх юм.')
 for text in ['Логог SVG зургаар харуулж хариулт авах.','Хариултыг шалган, оролдлого болон зоосыг шинэчлэх.','Чөлөөт тоглолт, ангилал, өдрийн сорил санал болгох.','Ахиц болон статистикийг төхөөрөмж дээр хадгалах.']:
     doc.add_paragraph(text,style='List Bullet')
-p('Апп: https://logo-quiz-tenges.netlify.app',size=11)
+app_link(p('Апп: ',size=11))
 p('GitHub: https://github.com/ruixy0510/logo-quiz-tenges',size=11)
 
 doc.add_page_break();h('2. Ашигласан гол widget-үүд')
@@ -87,7 +100,7 @@ h('Ашиглах заавар')
 for text in ['QR уншуулж аппыг хөтөч дээр нээнэ.','Лого таах эсвэл өдрийн сорилыг сонгоно.','Компанийн англи нэрийг бичиж хариултаа шалгана.','Шаардлагатай бол Hint эсвэл эхний үсэг авна.','Амжилт табаас таасан лого болон зоосоо харна.']:
     doc.add_paragraph(text,style='List Number')
 a=doc.add_paragraph();a.alignment=WD_ALIGN_PARAGRAPH.CENTER;a.add_run().add_picture(str(ROOT/'docs/qr-app.png'),width=Inches(1.45))
-a=doc.add_paragraph('https://logo-quiz-tenges.netlify.app');a.alignment=WD_ALIGN_PARAGRAPH.CENTER
+a=doc.add_paragraph();a.alignment=WD_ALIGN_PARAGRAPH.CENTER;app_link(a,12)
 
 doc.add_page_break();h('5. Аппын бодит дэлгэцүүд')
 t=doc.add_table(rows=2,cols=2)

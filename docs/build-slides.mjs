@@ -14,7 +14,7 @@ export async function finish({presentation:p}){
  let s=page(p,'QR уншуулаад шууд тоглоорой','Суулгах шаардлагагүй · утасны хөтөч дээр нээгдэнэ');
  s.images.add({path:root+'docs/qr-app.png',alt:'Logo Quiz апп нээх QR',fit:'contain',position:{left:90,top:205,width:360,height:360}});
  box(s,'steps','1. Утасны камераар QR уншуулна.\n2. Лого таах товчийг дарна.\n3. Брэндийн нэрийг бичиж шалгана.',535,218,650,180,24,ink);
- let a=box(s,'app-link','logo-quiz-tenges.netlify.app',535,455,660,48,23,navy,true);a.hyperlink={uri:'https://logo-quiz-tenges.netlify.app',isExternal:true};
+ let a=box(s,'app-link','logo-quiz-mn.netlify.app',535,455,660,48,23,navy,true);a.hyperlink={uri:'https://logo-quiz-mn.netlify.app',isExternal:true};
  a=box(s,'github-link','github.com/ruixy0510/logo-quiz-tenges',535,533,660,64,17,navy);a.hyperlink={uri:'https://github.com/ruixy0510/logo-quiz-tenges',isExternal:true};
  note(s,'Netlify дээр нийтэлсэн хувилбар HTTP 200 өгч, хөтөч дээр тоглоомын нүүр нээгдсэнийг шалгасан. GitHub-д эх код push хийсэн. QR нь дээрх HTTPS аппын холбоосыг агуулна.');
  s=page(p,'Дүгнэлт','Flutter-ийн үндсэн widget, төлөв болон хадгалалтыг нэг аппт нэгтгэв.');
